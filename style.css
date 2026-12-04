@@ -117,6 +117,17 @@ figure img, .card img, .thumbs img { border-radius: 8px; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags span { background: var(--accent-soft); padding: 3px 10px; border-radius: 999px; font-size: 14px; }
 
+/* certificates */
+.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 22px; }
+.cert {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  overflow: hidden; display: flex; flex-direction: column; min-width: 0;
+}
+.cert > a img { width: 100%; aspect-ratio: 8 / 5; object-fit: cover; border-bottom: 1px solid var(--line); }
+.cert h3 { font-size: 18px; }
+.cert-id { font-variant-numeric: tabular-nums; }
+.cert-id code { font: inherit; white-space: nowrap; }
+
 .contact p { max-width: 560px; }
 .foot { padding: 28px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
 
@@ -137,5 +148,5 @@ figure img, .card img, .thumbs img { border-radius: 8px; }
 @media (max-width: 420px) {
   html { scroll-padding-top: 28px; }
   .nav-inner { flex-direction: column; align-items: flex-start; height: auto; padding-top: 8px; padding-bottom: 8px; }
-  .nav nav a { margin: 0 14px 0 0; }
+  .nav nav a { margin: 0 12px 0 0; font-size: 13.5px; }
 }
