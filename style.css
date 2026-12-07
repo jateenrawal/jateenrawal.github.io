@@ -127,6 +127,9 @@ figure img, .card img, .thumbs img { border-radius: 8px; }
 .cert h3 { font-size: 18px; }
 .cert-id { font-variant-numeric: tabular-nums; }
 .cert-id code { font: inherit; white-space: nowrap; }
+.cert > a img { background: #fff; }
+.cert-links { margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.cert-links .more { margin-top: 0; }
 
 .contact p { max-width: 560px; }
 .foot { padding: 28px 0; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
